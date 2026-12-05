@@ -1,5 +1,5 @@
 <p align="left">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Sans&size=22&color=0A66C2&vCenter=true&width=500&lines=%E2%9A%99%EF%B8%8F+Systems+over+quick+fixes;%F0%9F%A4%9D+People+as+multipliers;%F0%9F%8E%AF+Execution+as+the+only+proof" alt="Systems over quick fixes · People as multipliers · Execution as the only proof" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Sans&size=22&color=818CF8&vCenter=true&width=500&lines=%E2%9A%99%EF%B8%8F+Systems+over+quick+fixes;%F0%9F%A4%9D+People+as+multipliers;%F0%9F%8E%AF+Execution+as+the+only+proof" alt="Systems over quick fixes · People as multipliers · Execution as the only proof" />
 </p>
 
 ### Hi, I'm Dmytro 👋
